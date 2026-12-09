@@ -1,0 +1,25 @@
+
+{
+  "manifest_version": 3,
+  "name": "Sparx Maths Step-by-Step Tutor",
+  "version": "1.1",
+  "description": "Shows a concise Sparx answer, saves bookwork codes, and provides an expandable explanation.",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "sidePanel",
+    "scripting"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  },
+  "action": {
+    "default_title": "Open Sparx Tutor"
+  }
+}
