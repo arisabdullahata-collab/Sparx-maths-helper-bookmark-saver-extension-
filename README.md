@@ -8,3 +8,12 @@ hey, this is my sparx helper(or just sparx tutor), You may use this however you 
 
 <img width="2560" height="2048" alt="lol" src="https://github.com/user-attachments/assets/f0ea9359-e2c2-49fc-897e-d23af7b1c9ec" />
 
+
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
+THIS IS NOT HACKS
